@@ -1,0 +1,18 @@
+{
+  "name": "find-the-first-break",
+  "displayName": "Find the First Break",
+  "version": "1.0.0",
+  "description": "A course funnel audit that asks about how your course gets sold, one question at a time, and stops after naming the first broken step.",
+  "author": {
+    "name": "Tom Libelt",
+    "url": "https://coursemarketinglab.com"
+  },
+  "homepage": "https://coursemarketinglab.com/find-the-first-break/claude/",
+  "keywords": [
+    "course",
+    "funnel",
+    "audit",
+    "course marketing"
+  ],
+  "privacyPolicyUrl": "https://coursemarketinglab.com/privacy-policy/claude/"
+}

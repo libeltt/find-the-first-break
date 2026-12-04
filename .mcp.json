@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "find-the-first-break": {
+      "type": "http",
+      "url": "https://mcp-claude.coursemarketinglab.com/mcp"
+    }
+  }
+}
