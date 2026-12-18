@@ -14,5 +14,8 @@
     "audit",
     "course marketing"
   ],
-  "privacyPolicyUrl": "https://coursemarketinglab.com/privacy-policy/claude/"
+  "privacyPolicyUrl": "https://coursemarketinglab.com/privacy-policy/claude/",
+  "supportUrl": "mailto:support@coursemarketinglab.com",
+  "documentationUrl": "https://coursemarketinglab.com/find-the-first-break/claude/",
+  "repository": "https://github.com/libeltt/find-the-first-break"
 }
