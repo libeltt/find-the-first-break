@@ -1,7 +1,7 @@
 {
   "name": "find-the-first-break",
   "displayName": "Find the First Break",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A course funnel audit that asks about how your course gets sold, one question at a time, and stops after naming the first broken step.",
   "author": {
     "name": "Tom Libelt",
